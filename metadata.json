@@ -1,0 +1,6 @@
+{
+  "name": "Mesh Communication",
+  "description": "A premium, secure serverless peer-to-peer mesh messaging application working entirely offline over Bluetooth, Wi-Fi Direct, and Nearby Connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

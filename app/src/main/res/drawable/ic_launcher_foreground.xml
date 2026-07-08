@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Security Shield Layer (3D/Depth vibe) -->
+    <path
+        android:fillColor="#151C2C"
+        android:pathData="M 54,22 L 81,25 L 81,51 C 81,69 54,83 54,83 C 54,83 27,69 27,51 L 27,25 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#38BDF8"
+        android:strokeLineJoin="round" />
+
+    <!-- Inner Secondary Shield Contour (Dual-layer security) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54,29 L 74,31 L 74,51 C 74,65 54,76 54,76 C 54,76 34,65 34,51 L 34,31 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#1E3A8A"
+        android:strokeLineJoin="round" />
+
+    <!-- Main Speech Bubble Card (Masked dark background for absolute pop and contrast) -->
+    <path
+        android:fillColor="#090F1B"
+        android:pathData="M 48,34 A 15,15 0 0,1 63,49 A 15,15 0 0,1 48,64 A 15,15 0 0,1 36.5,58.5 L 31,61 L 33.5,56 A 15,15 0 0,1 48,34 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+
+    <!-- High-Speed Zigzag Data Arrow representing active mesh intelligence and messaging -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 37.5,54.5 L 44,48 L 50,54 L 60,44"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Arrow Head -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54,44 L 60,44 L 60,50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Integrated Micro-Circuit Node Dots (Intelligence Mesh visual joints inside chat bubble) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M44,48m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M50,54m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M52,43m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-1 0" />
+
+</vector>
